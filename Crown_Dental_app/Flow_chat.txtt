@@ -1,0 +1,15 @@
+dental-app/
+ ├── backend/
+ │   ├── server.js
+ │   ├── db.js
+ │   └── routes/
+ │       ├── patients.js
+ │       ├── appointments.js
+ │       └── billing.js
+ ├── frontend/
+ │   ├── src/
+ │   │   ├── App.js
+ │   │   ├── pages/
+ │   │   │   ├── Patients.js
+ │   │   │   ├── Appointments.js
+ │   │   │   └── Billing.js
